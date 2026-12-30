@@ -1,0 +1,13 @@
+D:\Files\Business Project\Restaurant1\Restaurant\Application\bin\Debug\net11.0\Application.deps.json
+D:\Files\Business Project\Restaurant1\Restaurant\Application\bin\Debug\net11.0\Application.dll
+D:\Files\Business Project\Restaurant1\Restaurant\Application\bin\Debug\net11.0\Application.pdb
+D:\Files\Business Project\Restaurant1\Restaurant\Application\obj\Debug\net11.0\Application.csproj.AssemblyReference.cache
+D:\Files\Business Project\Restaurant1\Restaurant\Application\obj\Debug\net11.0\Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Files\Business Project\Restaurant1\Restaurant\Application\obj\Debug\net11.0\Application.AssemblyInfoInputs.cache
+D:\Files\Business Project\Restaurant1\Restaurant\Application\obj\Debug\net11.0\Application.AssemblyInfo.cs
+D:\Files\Business Project\Restaurant1\Restaurant\Application\obj\Debug\net11.0\Application.csproj.CoreCompileInputs.cache
+D:\Files\Business Project\Restaurant1\Restaurant\Application\obj\Debug\net11.0\Application.dll
+D:\Files\Business Project\Restaurant1\Restaurant\Application\obj\Debug\net11.0\refint\Application.dll
+D:\Files\Business Project\Restaurant1\Restaurant\Application\obj\Debug\net11.0\Application.pdb
+D:\Files\Business Project\Restaurant1\Restaurant\Application\obj\Debug\net11.0\ref\Application.dll
+D:\Files\Business Project\Restaurant1\Restaurant\Application\obj\Debug\net11.0\Applicat.44B5EDA2.Up2Date

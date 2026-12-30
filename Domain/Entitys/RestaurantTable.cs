@@ -1,0 +1,13 @@
+﻿namespace Domain.Entitys
+{
+    /// <summary>
+    /// RestaurantTable.cs — میز
+    /// </summary>
+    public class RestaurantTable
+    {
+        public int Id { get; set; }
+        public string TableNumber { get; set; }
+        public int Capacity { get; set; }
+        public bool IsOccupied { get; set; } = false;
+    }
+}
